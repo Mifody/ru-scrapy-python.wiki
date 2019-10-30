@@ -5,3 +5,5 @@
 [Dockerize PostgreSQL](https://docs.docker.com/engine/examples/postgresql_service/)
 
 [Что такое Docker, и как его использовать? Подробно рассказываем](https://proglib.io/p/docker/)
+
+[Полное практическое руководство по Docker: с нуля до кластера на AWS](https://habr.com/ru/post/310460/)
